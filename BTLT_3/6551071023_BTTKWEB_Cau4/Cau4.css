@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+main{
+    width: 750px;
+    height: auto;
+}
+.title h2{
+    color: red;
+}
+.link a{
+    margin-left: 10px;
+    color:blue;
+    text-decoration: underline;
+}
+
+link{
+    margin-top: 18px;
+    font-size: 18px;
+}
+
+.contact{
+    font-size: 18px;
+    text-align: center;
+    margin-top: 20px;
+}

@@ -1,0 +1,32 @@
+h2{
+    color: red;
+    font-family: arial;
+
+}
+table{
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+table tr th{
+    border: 1px solid yellow;
+}
+table tr:first-child{
+    background-color: red;
+    color: white;
+    padding: 2px 14px;
+}
+table tr:nth-child(2){
+    background-color: red;
+    color: white;
+    padding: 2px 14px;
+}
+
+table tr:nth-child(3) th:first-child{
+    color: red;
+}
+table tr:nth-child(9) th:first-child{
+    color: red;
+}
+table tr:last-child{
+    text-align: left;
+}

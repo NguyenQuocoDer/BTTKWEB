@@ -1,0 +1,36 @@
+main{
+    width: 750px;
+    height: auto;
+}
+h2{
+    background-color: pink;
+    color: rgb(205, 63, 87);
+    text-align: center;
+}
+
+.content-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: rgba(255, 255, 0, 0.711);
+}
+.content-box div hr{
+    width: 70%;
+    margin-top: 20px;
+}
+.content-box div p{
+    margin: 4px 0;
+    text-align: center;
+}
+.content-box div:first-child{
+    color: blue;
+}
+.content-box div:nth-child(2){
+    color: red;
+}
+.content-box div:last-child{
+    color: green;
+}
+

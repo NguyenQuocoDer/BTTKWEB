@@ -1,0 +1,47 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+section{
+  width: 400px;
+  border: 1px solid black;
+}
+
+h2{
+  color: green;
+  text-align: center;
+}
+
+.subject{
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.formula{
+  color: red;
+}
+
+.code-box{
+  background-color: rgba(101, 101, 101, 0.3);
+  display: flex;
+  justify-content: center;
+  margin: 16px 0;
+}
+
+.code{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 200px;
+}
+
+.code p{
+  font-family: monospace;
+  color: blue;
+}
+
+.code p:nth-child(2){
+  text-align: end;
+}

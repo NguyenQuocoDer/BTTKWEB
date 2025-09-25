@@ -1,0 +1,33 @@
+main{
+    width: 750px;
+    height: auto;
+}
+h2{
+    color:red;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 16px;
+    font-weight: 600;
+}
+.title{
+    color:red;
+}
+
+.title h4 span{
+    color: blue;
+    margin-right: 12px;
+}
+.title-2{
+    color: blue;
+}
+.title-2 p span{
+    margin: 0 12px 30px;
+}
+.contact{
+    color:blue;
+    margin-top: 12px;
+    font-weight: 600;
+}
